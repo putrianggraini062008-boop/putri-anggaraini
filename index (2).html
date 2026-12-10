@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pendaftaran Anggota Baru Orbit – UIN Bukittinggi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<symbol id="orbit-mark" viewBox="-14 -14 488 488">
+<defs><linearGradient id="hx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b3bfc8"/><stop offset="1" stop-color="#5f707b"/></linearGradient></defs>
+<path stroke="var(--logo-blue)" stroke-width="5" fill="none" d="M230 10V450M23 230H437M130 85L230 230M93 130L230 230M323 85L230 230M367 130L230 230M93 335L230 230M135 377L230 230M367 335L230 230M328 377L230 230"/>
+<g fill="var(--logo-blue)"><circle cx="230" cy="10" r="22"/><circle cx="230" cy="450" r="22"/><circle cx="23" cy="230" r="22"/><circle cx="437" cy="230" r="22"/>
+<circle cx="130" cy="85" r="19"/><circle cx="93" cy="130" r="19"/><circle cx="323" cy="85" r="19"/><circle cx="367" cy="130" r="19"/>
+<circle cx="93" cy="335" r="19"/><circle cx="135" cy="377" r="19"/><circle cx="367" cy="335" r="19"/><circle cx="328" cy="377" r="19"/></g>
+<polygon points="73,230 185,117 275,117 390,230 275,355 185,355" fill="url(#hx)"/>
+<path fill="#1b2228" fill-rule="evenodd" d="M160 118H300L338 165V295L300 342H160L122 295V165ZM230 150L292 230L230 310L168 230Z"/>
+<path d="M230 150L292 230L230 310L168 230Z" fill="#fff"/>
+<g stroke="var(--logo-blue)" stroke-width="4" fill="none"><path d="M230 172V288M188 230H272"/><circle cx="230" cy="230" r="9" fill="#fff"/></g>
+</symbol></svg>
+<header>
+  <div class="wrap bar">
+    <a class="lockup" href="#top" aria-label="Orbit, Organisasi Berbasis IT, ke halaman atas">
+      <svg class="mark" aria-hidden="true"><use href="#orbit-mark"/></svg>
+      <span class="word"><b><i>O</i>RBIT</b><small>Organisasi Berbasis IT</small></span>
+    </a>
+    <nav aria-label="Navigasi">
+      <a href="#tentang">Tentang</a><a href="#syarat">Syarat</a><a href="#alur">Alur</a>
+      <a class="btn sm daftar" href="#" target="_blank" rel="noopener">Daftar</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <h1>Pendaftaran anggota baru Orbit sudah dibuka.</h1>
+      <p class="lead">Orbit adalah organisasi berbasis IT di UIN Bukittinggi. Pendaftarannya lewat satu formulir online dan prosesnya hanya empat langkah.</p>
+      <div class="actions">
+        <a class="btn daftar" href="#" target="_blank" rel="noopener">Isi formulir pendaftaran</a>
+        <a class="plain" href="#alur">Baca alurnya</a>
+      </div>
+      <p id="deadline" hidden></p>
+    </div>
+    <svg class="orbit" viewBox="-14 -14 488 488" role="img" aria-label="Logo Orbit"><use href="#orbit-mark"/></svg>
+  </div>
+
+  <section id="tentang"><div class="wrap two">
+    <h2>Tentang Orbit</h2>
+    <div>
+      <p>Orbit adalah organisasi mahasiswa UIN Bukittinggi yang bergerak di bidang teknologi informasi.</p>
+      <p>Anggota belajar bersama, mengerjakan proyek, dan saling membantu berkembang. Pendaftaran anggota baru dilakukan lewat formulir di halaman ini.</p>
+    </div>
+  </div></section>
+
+  <section id="divisi" hidden><div class="wrap two">
+    <h2>Pilihan divisi</h2><ul id="divList"></ul>
+  </div></section>
+
+  <section id="syarat"><div class="wrap two">
+    <h2>Syarat pendaftar</h2>
+    <ul class="req">
+      <li>Mahasiswa aktif UIN Bukittinggi.</li>
+      <li>Tertarik pada bidang teknologi informasi.</li>
+      <li>Bersedia mengikuti kegiatan organisasi.</li>
+      <li>Mengisi formulir dengan data yang benar.</li>
+    </ul>
+  </div></section>
+
+  <section id="alur"><div class="wrap two">
+    <h2>Alur pendaftaran</h2>
+    <ol class="steps">
+      <li><b>Buka formulir</b><span>Tekan tombol daftar, formulir terbuka di tab baru.</span></li>
+      <li><b>Isi data diri</b><span>Lengkapi semua kolom, lalu kirim.</span></li>
+      <li><b>Pantau informasi seleksi</b><span>Tahap berikutnya diumumkan melalui kontak resmi Orbit.</span></li>
+      <li><b>Ikuti seleksi</b><span>Datang sesuai jadwal yang diumumkan.</span></li>
+    </ol>
+  </div></section>
+
+  <section class="end"><div class="wrap">
+    <h2>Siap bergabung dengan Orbit?</h2>
+    <a class="btn daftar" href="#" target="_blank" rel="noopener">Isi formulir pendaftaran</a>
+  </div></section>
+</main>
+<footer><div class="wrap">
+  <span id="kontak"></span><span>© <span id="yr"></span> Orbit, UIN Bukittinggi</span>
+</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
